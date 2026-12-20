@@ -1,0 +1,516 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f2;
+    color: #263b2b;
+    line-height: 1.6;
+}
+
+h1 {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 40px;
+}
+
+h2 {
+    color: #166534;
+    margin: 25px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    margin: 15px;
+    font-size: 17px;
+}
+
+h3 {
+    color: #15803d;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    background-color: #064e3b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.navbar ul li a:hover {
+    color: #facc15;
+}
+
+
+
+
+
+
+/* Hero Section */
+
+.hero {
+    height: 500px;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("https://images.unsplash.com/photo-1602216056096-3b40cc0c9944");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    background: none;
+    color: white;
+    font-size: 55px;
+    padding: 10px;
+}
+
+.hero-content h2 {
+    color: #facc15;
+    font-size: 32px;
+    margin: 10px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 18px;
+    margin: 20px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #16a34a;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: #15803d;
+}
+
+
+
+/* Destination Section */
+
+.destinations {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.destinations h2 {
+    font-size: 32px;
+}
+
+.section-description {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1250px;
+    margin: 30px auto;
+}
+
+
+.destination-card {
+    background-color: white;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    font-size: 23px;
+    margin: 15px;
+}
+
+.destination-card p {
+    padding: 0 15px 20px;
+    color: #555;
+}
+
+
+/* About Kerala Section */
+
+.about {
+    background-color: #e8f5e9;
+    padding: 50px 80px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #14532d;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    color: #444;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Gallery Section */
+
+.gallery {
+    padding: 50px 30px;
+    background-color: #f4f8f2;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 32px;
+    color: #14532d;
+    margin-bottom: 15px;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.gallery-container img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Section */
+
+.contact {
+    background-color: #e8f5e9;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #14532d;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: #444;
+    font-size: 17px;
+    margin: 12px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    color: white;
+    margin: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .destination-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+
+@media (max-width: 480px) {
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 15px;
+    }
+
+    .hero {
+        height: 400px;
+        padding: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content h2 {
+        font-size: 24px;
+    }
+
+    .about {
+        padding: 35px 20px;
+    }
+
+    .destination-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .gallery-container img {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* MUNNAR PAGE */
+
+.munnar-hero {
+    height: 420px;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                url("images/munnar.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.munnar-hero h1 {
+    background: none;
+    color: white;
+    font-size: 48px;
+    padding: 10px;
+}
+
+.munnar-hero h2 {
+    color: #facc15;
+    font-size: 28px;
+}
+
+.munnar-hero p {
+    color: white;
+    font-size: 18px;
+}
+
+.munnar-about {
+    background-color: #e8f5e9;
+    padding: 45px 30px;
+    text-align: center;
+}
+
+.munnar-about h2,
+.munnar-places h2 {
+    color: #14532d;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.munnar-about p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.munnar-places {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.munnar-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.munnar-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.munnar-card:hover {
+    transform: translateY(-8px);
+}
+
+.munnar-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.munnar-card h3 {
+    font-size: 20px;
+    padding: 10px;
+}
+
+.munnar-card p {
+    color: #555;
+    padding: 0 15px 20px;
+    line-height: 1.6;
+}
+
+/* MUNNAR PAGE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .munnar-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .munnar-hero h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .munnar-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.destination-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.view-more {
+    display: inline-block;
+    background-color: #166534;
+    color: white;
+    padding: 10px 18px;
+    margin: 10px 0 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.destination-link:hover .view-more {
+    background-color: #15803d;
+}
+
+/* DESTINATION HERO BACKGROUND IMAGES */
+
+.munnar-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/munnar.jpg");
+}
+
+.alleppey-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/alleppey.jpg");
+}
+
+
+/* DESTINATION HERO BACKGROUND IMAGES */
+
+.munnar-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/munnar.jpg");
+}
+
+.alleppey-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/alleppey.jpg");
+}
+
+.wayanad-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/wayanad.jpg");
+}
+
+.kochi-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/kochi.jpg");
+}
+
+.thekkady-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/thekkady.jpg");
+}
+
+.varkala-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/varkala.jpg");
+}
+
+.kumarakom-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/kumarakom.jpg");
+}
+
+.athirappilly-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+                      url("images/athirappilly.jpg");
+}
